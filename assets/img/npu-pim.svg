@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" font-family="system-ui, sans-serif" font-size="26" font-weight="600" text-anchor="middle">
+  <g fill="none" stroke="#000" stroke-width="3">
+    <rect x="90" y="16" width="120" height="50" rx="8" />
+    <rect x="22" y="128" width="110" height="56" rx="8" />
+    <rect x="168" y="128" width="110" height="56" rx="8" />
+    <path d="M132 156h36" />
+  </g>
+  <g fill="none" stroke="#c0102a" stroke-width="3" stroke-dasharray="7 5">
+    <path d="M122 66L84 120" />
+    <path d="M178 66l38 54" />
+  </g>
+  <g fill="#c0102a">
+    <path d="M77 128l1-16 12 9z" />
+    <path d="M223 128l-13-7 12-9z" />
+  </g>
+  <g fill="#000">
+    <text x="150" y="50">LLM</text>
+    <text x="77" y="165">NPU</text>
+    <text x="223" y="165">PIM</text>
+  </g>
+</svg>
