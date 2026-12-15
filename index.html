@@ -101,6 +101,10 @@
       time {
         float: right;
         margin-left: 16px;
+        text-align: right;
+      }
+      time span {
+        display: block;
       }
       ul {
         margin: 0;
@@ -127,6 +131,7 @@
           float: none;
           display: block;
           margin: 0;
+          text-align: left;
         }
         article {
           grid-template-columns: 1fr;
@@ -233,9 +238,16 @@
     <h2>Experience</h2>
     <ul>
       <li>
+        <img src="assets/img/logo-sandisk.svg" alt="" />
+        <p>
+          <time>Incoming <span>Milpitas, CA</span></time><b>Sandisk</b><br />
+          Memory System Design Engineer
+        </p>
+      </li>
+      <li>
         <img src="assets/img/logo-purdue.png" alt="" />
         <p>
-          <time>Aug. 2024 – Present</time><b>Purdue University</b><br />
+          <time>Aug. 2024 – Present <span>West Lafayette, IN</span></time><b>Purdue University</b><br />
           Graduate Research Assistant<br />
           <small>Stochastic computing and memory-centric architectures for AI inference</small>
         </p>
@@ -243,7 +255,7 @@
       <li>
         <img src="assets/img/logo-skhynix.png" alt="" />
         <p>
-          <time>Jun. 2026 – Aug. 2026</time><b>SK hynix</b><br />
+          <time>Jun. 2026 – Aug. 2026 <span>Gyeonggi, Korea</span></time><b>SK hynix</b><br />
           DRAM System Analysis Intern<br />
           <small>Memory-centric architecture modeling for LLM inference</small>
         </p>
@@ -251,7 +263,7 @@
       <li>
         <img src="assets/img/logo-hanyang.png" alt="" />
         <p>
-          <time>Jul. 2023 – Dec. 2023</time><b>Hanyang University</b><br />
+          <time>Jul. 2023 – Dec. 2023 <span>Seoul, Korea</span></time><b>Hanyang University</b><br />
           Undergraduate Research Assistant<br />
           <small>Quantization and RAG for a domain-specific LLM</small>
         </p>
@@ -259,7 +271,7 @@
       <li>
         <img src="assets/img/logo-kist.png" alt="" />
         <p>
-          <time>Sep. 2022 – Feb. 2023</time><b>Korea Institute of Science and Technology (KIST)</b><br />
+          <time>Sep. 2022 – Feb. 2023 <span>Seoul, Korea</span></time><b>Korea Institute of Science and Technology (KIST)</b><br />
           Research Intern<br />
           <small>FPGA-based digital lock-in amplifier for gas measurement</small>
         </p>
