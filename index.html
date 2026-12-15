@@ -26,10 +26,14 @@
       a:hover {
         text-decoration: underline;
       }
-      header,
-      article {
+      header {
         display: flex;
         flex-wrap: wrap;
+        gap: 20px 28px;
+      }
+      article {
+        display: grid;
+        grid-template-columns: 160px 1fr;
         gap: 20px 28px;
       }
       header {
@@ -84,14 +88,15 @@
         font-size: 0.95rem;
         opacity: 0.7;
       }
+      article + article {
+        margin-top: 12px;
+      }
       article img {
-        flex: 0 1 160px;
-        min-width: 0;
+        width: 100%;
         height: auto;
-        align-self: flex-start;
       }
       article div {
-        flex: 1 1 320px;
+        grid-column: 2;
       }
       time {
         float: right;
@@ -122,6 +127,15 @@
           float: none;
           display: block;
           margin: 0;
+        }
+        article {
+          grid-template-columns: 1fr;
+        }
+        article img {
+          width: 160px;
+        }
+        article div {
+          grid-column: 1;
         }
       }
       @media (prefers-color-scheme: dark) {
@@ -192,6 +206,16 @@
           CO-MAC processes weights in order of increasing magnitude, reducing CNN inference latency by up to 54.8% over the state-of-the-art
           stochastic accelerator.
         </p>
+      </div>
+    </article>
+    <article>
+      <div>
+        <h3>Under review</h3>
+        <p>
+          <b>Hwangyu Cho</b> (first author)<br />
+          International Symposium on Computer Architecture (ISCA)
+        </p>
+        <p>Details will be shared after the review ends.</p>
       </div>
     </article>
 
