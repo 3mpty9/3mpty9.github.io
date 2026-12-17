@@ -9,12 +9,13 @@
       :root {
         color-scheme: light dark;
         background: Canvas;
+        scroll-behavior: smooth;
         --link: #1d5fa8;
       }
       body {
         max-width: 680px;
         margin: 0 auto;
-        padding: 56px 24px;
+        padding: 0 24px 56px;
         font:
           16px/1.6 system-ui,
           sans-serif;
@@ -25,6 +26,26 @@
       }
       a:hover {
         text-decoration: underline;
+      }
+      nav {
+        position: sticky;
+        top: 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 2px 18px;
+        margin-bottom: 28px;
+        padding: 12px 0;
+        background: Canvas;
+        font-size: 0.95rem;
+      }
+      nav a {
+        color: inherit;
+        opacity: 0.7;
+      }
+      nav a:hover {
+        opacity: 1;
+        text-decoration: none;
       }
       header {
         display: flex;
@@ -70,6 +91,7 @@
         line-height: 1.2;
       }
       h2 {
+        scroll-margin-top: 56px;
         margin: 44px 0 14px;
         padding-bottom: 6px;
         border-bottom: 1px solid #8884;
@@ -127,6 +149,13 @@
         grid-column: 2;
       }
       @media (max-width: 480px) {
+        nav {
+          position: static;
+          justify-content: flex-start;
+        }
+        h2 {
+          scroll-margin-top: 12px;
+        }
         li time {
           float: none;
           display: block;
@@ -155,6 +184,14 @@
     </style>
   </head>
   <body>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#publications">Publications</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#awards">Awards</a>
+      <a href="#service">Service</a>
+    </nav>
     <header>
       <img src="assets/img/my_photo.jpg" alt="Hwangyu Cho" />
       <div>
@@ -190,7 +227,7 @@
       </div>
     </header>
 
-    <h2>About</h2>
+    <h2 id="about">About</h2>
     <p>
       I am an M.S. student in Electrical and Computer Engineering at Purdue University, advised by Prof. Younghyun Kim in the
       <a href="https://engineering.purdue.edu/neis/">NEIS Lab</a>. My research interests are energy-efficient ML accelerators, memory-centric
@@ -198,7 +235,7 @@
     </p>
     <p>I received my B.S. in Electrical Engineering, <i>summa cum laude</i>, from Hanyang University.</p>
 
-    <h2>Publications</h2>
+    <h2 id="publications">Publications</h2>
     <article>
       <img class="lineart" src="assets/img/pim-chip.svg" alt="Illustration of a chip labeled PIM" width="300" height="200" />
       <div>
@@ -225,7 +262,7 @@
       </div>
     </article>
 
-    <h2>Education</h2>
+    <h2 id="education">Education</h2>
     <p>
       <time>Dec. 2026 (expected)</time><b>Purdue University</b><br />
       <small>M.S. in Electrical and Computer Engineering · Advisor: Prof. Younghyun Kim</small>
@@ -235,7 +272,7 @@
       <small>B.S. in Electrical Engineering · Advisor: Prof. Jungwook Choi</small>
     </p>
 
-    <h2>Experience</h2>
+    <h2 id="experience">Experience</h2>
     <ul>
       <li>
         <img src="assets/img/logo-sandisk.svg" alt="" />
@@ -278,14 +315,14 @@
       </li>
     </ul>
 
-    <h2>Honors &amp; Awards</h2>
+    <h2 id="awards">Honors &amp; Awards</h2>
     <p><time>2025</time><b>Young Fellowship</b>, ACM/IEEE Design Automation Conference</p>
     <p><time>2023</time><b>Excellence Award</b>, Capstone Design Fair, School of Engineering, Hanyang University</p>
     <p>
       <time>2023</time><b>Honorable Mention</b>, Graduate Projects and Theses Competition, Department of Electronic Engineering, Hanyang University
     </p>
 
-    <h2>Service</h2>
-    <p><b>Reviewer</b>, IEEE Transactions on Computers</p>
+    <h2 id="service">Service</h2>
+    <p><time>2026</time><b>Reviewer</b>, IEEE Transactions on Computers</p>
   </body>
 </html>
